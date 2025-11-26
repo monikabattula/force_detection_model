@@ -1,0 +1,43 @@
+COMFORT THRESHOLDS
+================================================================================
+
+percentile_threshold: 4.4922
+stress_threshold: 4.4922
+gradient_threshold: 0.1350
+anomaly_threshold: 4.5433
+combined_threshold: 3.6310
+
+
+COMFORT THRESHOLD DETERMINATION METHODOLOGY:
+
+1. PERCENTILE-BASED THRESHOLD (4.4922):
+   - Calculated as 85.0th percentile of force distribution
+   - Assumes most comfortable forces are in lower percentiles
+   - Removes outliers using IQR method for robustness
+
+2. STRESS-BASED THRESHOLD (4.4922):
+   - Based on MeanStress values from phone sensor data
+   - Uses 80.0th percentile of stress distribution
+   - Incorporates skin biomechanics (stress indicates tissue response)
+
+3. GRADIENT-BASED THRESHOLD (0.1350):
+   - Based on rate of change of force (gradients)
+   - Sudden force changes may indicate discomfort
+   - Uses 90.0th percentile of gradient distribution
+
+4. ANOMALY DETECTION THRESHOLD (4.5433):
+   - Uses Isolation Forest to detect unusual force patterns
+   - Unusual patterns may correlate with discomfort
+   - Threshold = 90th percentile of normal (non-anomalous) forces
+
+5. COMBINED THRESHOLD (3.6310):
+   - Weighted average of all methods
+   - Weights: Percentile (30%), Stress (30%), Gradient (20%), Anomaly (20%)
+   - More robust than individual methods
+   - RECOMMENDED THRESHOLD FOR USE
+
+COMFORT ZONES:
+- Comfortable: Force <= 2.1786 (60% of threshold)
+- Moderate: 2.1786 < Force <= 3.0863 (60-85% of threshold)
+- Uncomfortable: Force > 3.0863 (above 85% of threshold)
+        

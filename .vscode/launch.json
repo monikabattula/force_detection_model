@@ -1,0 +1,43 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: Force Detection Model (Binary)",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "console": "integratedTerminal",
+            "args": [
+                "--model_type", "comfort_binary"
+            ],
+            "justMyCode": true,
+            "env": {
+                "PYTHONUNBUFFERED": "1"
+            }
+        },
+        {
+            "name": "Python: Force Detection Model (Regression)",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "console": "integratedTerminal",
+            "args": [
+                "--model_type", "regression"
+            ],
+            "justMyCode": true,
+            "env": {
+                "PYTHONUNBUFFERED": "1"
+            }
+        },
+        {
+            "name": "Python: Test Setup",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/test_setup.py",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        }
+    ]
+}
+
+
