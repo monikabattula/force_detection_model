@@ -1,0 +1,195 @@
+
+====================================================================================================
+  RUNNING PREDICTIONS WITH TRAINED MODELS
+====================================================================================================
+
+Loading features from extracted_features.csv...
+✓ Loaded 2324 feature windows
+✓ Total features: 388
+
+====================================================================================================
+  REGRESSION MODEL - FORCE PREDICTIONS
+====================================================================================================
+
+Loading regression model...
+✓ Model loaded successfully
+  Model type: regression
+  Number of features: 382
+
+Making predictions on 2324 samples...
+✓ Predictions completed
+  Predicted 2324 force values
+
+PREDICTION STATISTICS:
+----------------------------------------------------------------------------------------------------
+  Mean predicted force: 1.917432
+  Median predicted force: 1.395982
+  Std predicted force: 1.661097
+  Min predicted force: 0.004914
+  Max predicted force: 12.211021
+
+COMFORT LEVEL DISTRIBUTION:
+----------------------------------------------------------------------------------------------------
+  Comfortable (≤ 2.1786): 1383 samples (59.51%)
+  Moderate (2.1786 < Force ≤ 3.0863): 176 samples (7.57%)
+  Uncomfortable (> 3.0863): 765 samples (32.92%)
+
+====================================================================================================
+  SAMPLE PREDICTIONS (First 30 samples)
+====================================================================================================
+
+Index    Predicted Force    Comfort Level  
+----------------------------------------------------------------------------------------------------
+0        0.539900           Comfortable    
+1        0.357331           Comfortable    
+2        1.214022           Comfortable    
+3        1.336465           Comfortable    
+4        1.005660           Comfortable    
+5        0.844577           Comfortable    
+6        0.360683           Comfortable    
+7        0.307780           Comfortable    
+8        0.603290           Comfortable    
+9        1.304568           Comfortable    
+10       0.777337           Comfortable    
+11       0.758066           Comfortable    
+12       0.131579           Comfortable    
+13       0.427161           Comfortable    
+14       0.463074           Comfortable    
+15       0.530915           Comfortable    
+16       0.238486           Comfortable    
+17       0.250791           Comfortable    
+18       0.241259           Comfortable    
+19       0.495501           Comfortable    
+20       0.773137           Comfortable    
+21       0.327846           Comfortable    
+22       0.499122           Comfortable    
+23       0.164174           Comfortable    
+24       0.779532           Comfortable    
+25       0.876581           Comfortable    
+26       1.048806           Comfortable    
+27       0.206707           Comfortable    
+28       0.720332           Comfortable    
+29       0.318779           Comfortable    
+
+====================================================================================================
+  PREDICTION vs ACTUAL (Samples with labels)
+====================================================================================================
+
+Index    Actual Force    Predicted Force    Error        Comfort Level  
+----------------------------------------------------------------------------------------------------
+0        0.001229        0.131579           0.130350     Comfortable    
+1        0.000692        0.427161           0.426469     Comfortable    
+2        0.000144        0.463074           0.462931     Comfortable    
+3        0.000470        0.530915           0.530445     Comfortable    
+4        0.000723        0.238486           0.237763     Comfortable    
+5        0.001888        0.241259           0.239371     Comfortable    
+6        0.000805        0.773137           0.772331     Comfortable    
+7        0.001203        0.327846           0.326643     Comfortable    
+8        0.000878        0.499122           0.498244     Comfortable    
+9        0.002134        0.164174           0.162040     Comfortable    
+10       0.023075        0.206707           0.183632     Comfortable    
+11       0.012238        0.315320           0.303082     Comfortable    
+12       0.254530        0.657192           0.402662     Comfortable    
+13       0.239594        0.162362           0.077232     Comfortable    
+14       0.248026        0.195765           0.052261     Comfortable    
+15       0.241070        0.228797           0.012273     Comfortable    
+16       0.231891        0.180843           0.051048     Comfortable    
+17       0.223381        0.206182           0.017199     Comfortable    
+18       0.222041        0.280112           0.058071     Comfortable    
+19       0.225107        0.576699           0.351592     Comfortable    
+
+====================================================================================================
+  BINARY CLASSIFIER - COMFORT PREDICTIONS
+====================================================================================================
+
+Loading binary classifier...
+✓ Model loaded successfully
+  Comfort threshold: 3.6310
+  Number of features: 381
+
+Making predictions on 2324 samples...
+✓ Predictions completed
+  Predicted 2324 comfort levels
+
+PREDICTION STATISTICS:
+----------------------------------------------------------------------------------------------------
+  Comfortable (0): 1505 samples (64.76%)
+  Uncomfortable (1): 819 samples (35.24%)
+  Mean confidence (Comfortable): 61.13%
+  Mean confidence (Uncomfortable): 38.87%
+
+====================================================================================================
+  SAMPLE PREDICTIONS (First 30 samples)
+====================================================================================================
+
+Index    Predicted    Prob(Comfort)   Prob(Discomfort)   Confidence   Comfort Level  
+----------------------------------------------------------------------------------------------------
+0        Comfortable  0.8710          0.1290             87.10       % Comfortable    
+1        Comfortable  0.8839          0.1161             88.39       % Comfortable    
+2        Comfortable  0.7564          0.2436             75.64       % Comfortable    
+3        Comfortable  0.7910          0.2090             79.10       % Comfortable    
+4        Comfortable  0.8160          0.1840             81.60       % Comfortable    
+5        Comfortable  0.8094          0.1906             80.94       % Comfortable    
+6        Comfortable  0.8219          0.1781             82.19       % Comfortable    
+7        Comfortable  0.8577          0.1423             85.77       % Comfortable    
+8        Comfortable  0.8797          0.1203             87.97       % Comfortable    
+9        Comfortable  0.8657          0.1343             86.57       % Comfortable    
+10       Comfortable  0.7530          0.2470             75.30       % Comfortable    
+11       Comfortable  0.8653          0.1347             86.53       % Comfortable    
+12       Comfortable  0.9693          0.0307             96.93       % Comfortable    
+13       Comfortable  0.9001          0.0999             90.01       % Comfortable    
+14       Comfortable  0.9580          0.0420             95.80       % Comfortable    
+15       Comfortable  0.8882          0.1118             88.82       % Comfortable    
+16       Comfortable  0.8813          0.1187             88.13       % Comfortable    
+17       Comfortable  0.8486          0.1514             84.86       % Comfortable    
+18       Comfortable  0.9073          0.0927             90.73       % Comfortable    
+19       Comfortable  0.8770          0.1230             87.70       % Comfortable    
+20       Comfortable  0.9110          0.0890             91.10       % Comfortable    
+21       Comfortable  0.8973          0.1027             89.73       % Comfortable    
+22       Comfortable  0.7334          0.2666             73.34       % Comfortable    
+23       Comfortable  0.9288          0.0712             92.88       % Comfortable    
+24       Comfortable  0.7850          0.2150             78.50       % Comfortable    
+25       Comfortable  0.8265          0.1735             82.65       % Comfortable    
+26       Comfortable  0.8318          0.1682             83.18       % Comfortable    
+27       Comfortable  0.8872          0.1128             88.72       % Comfortable    
+28       Comfortable  0.8250          0.1750             82.50       % Comfortable    
+29       Comfortable  0.8582          0.1418             85.82       % Comfortable    
+
+====================================================================================================
+  PREDICTION vs ACTUAL (Samples with labels)
+====================================================================================================
+  Accuracy: 96.28%
+
+Index    Actual       Predicted    Prob(Comfort)   Prob(Discomfort)   Correct   
+----------------------------------------------------------------------------------------------------
+0        Comfort      Comfort      0.9693          0.0307             ✓         
+1        Comfort      Comfort      0.9001          0.0999             ✓         
+2        Comfort      Comfort      0.9580          0.0420             ✓         
+3        Comfort      Comfort      0.8882          0.1118             ✓         
+4        Comfort      Comfort      0.8813          0.1187             ✓         
+5        Comfort      Comfort      0.9073          0.0927             ✓         
+6        Comfort      Comfort      0.9110          0.0890             ✓         
+7        Comfort      Comfort      0.8973          0.1027             ✓         
+8        Comfort      Comfort      0.7334          0.2666             ✓         
+9        Comfort      Comfort      0.9288          0.0712             ✓         
+10       Comfort      Comfort      0.8872          0.1128             ✓         
+11       Comfort      Comfort      0.9172          0.0828             ✓         
+12       Comfort      Comfort      0.9695          0.0305             ✓         
+13       Comfort      Comfort      0.9756          0.0244             ✓         
+14       Comfort      Comfort      0.9457          0.0543             ✓         
+15       Comfort      Comfort      0.9900          0.0100             ✓         
+16       Comfort      Comfort      0.9940          0.0060             ✓         
+17       Comfort      Comfort      0.9853          0.0147             ✓         
+18       Comfort      Comfort      0.9680          0.0320             ✓         
+19       Comfort      Comfort      0.9166          0.0834             ✓         
+
+====================================================================================================
+  PREDICTIONS COMPLETE
+====================================================================================================
+
+
+Summary:
+  ✓ Regression predictions: 2324 samples
+  ✓ Binary predictions: 2324 samples
+
+Models are ready to use for new data predictions!

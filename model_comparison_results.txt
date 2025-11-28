@@ -1,0 +1,164 @@
+
+====================================================================================================
+  MODEL COMPARISON - MULTIPLE ALGORITHMS
+====================================================================================================
+
+Loading and preparing data...
+✓ Loaded 2122 samples with 388 features
+  Class distribution: 1269 Comfortable, 853 Uncomfortable
+  Train: 1697 samples, Test: 425 samples
+
+====================================================================================================
+Training Random Forest...
+
+Random Forest Results:
+----------------------------------------------------------------------------------------------------
+  Train Accuracy: 1.0000 (100.00%)
+  Test Accuracy:  0.9835 (98.35%)
+  Train F1-Score: 1.0000 (100.00%)
+  Test F1-Score:  0.9835 (98.35%)
+  Test ROC-AUC:   0.9981 (99.81%)
+  CV F1-Score:    0.9669 ± 0.0147
+
+====================================================================================================
+Training Gradient Boosting...
+
+Gradient Boosting Results:
+----------------------------------------------------------------------------------------------------
+  Train Accuracy: 1.0000 (100.00%)
+  Test Accuracy:  0.9812 (98.12%)
+  Train F1-Score: 1.0000 (100.00%)
+  Test F1-Score:  0.9812 (98.12%)
+  Test ROC-AUC:   0.9981 (99.81%)
+  CV F1-Score:    0.9735 ± 0.0125
+
+====================================================================================================
+Training Support Vector Machine (SVM)...
+
+Support Vector Machine (SVM) Results:
+----------------------------------------------------------------------------------------------------
+  Train Accuracy: 0.9487 (94.87%)
+  Test Accuracy:  0.8682 (86.82%)
+  Train F1-Score: 0.9484 (94.84%)
+  Test F1-Score:  0.8646 (86.46%)
+  Test ROC-AUC:   0.9387 (93.87%)
+  CV F1-Score:    0.8583 ± 0.0204
+
+====================================================================================================
+Training Neural Network (MLP)...
+
+Neural Network (MLP) Results:
+----------------------------------------------------------------------------------------------------
+  Train Accuracy: 0.9888 (98.88%)
+  Test Accuracy:  0.8729 (87.29%)
+  Train F1-Score: 0.9888 (98.88%)
+  Test F1-Score:  0.8716 (87.16%)
+  Test ROC-AUC:   0.9342 (93.42%)
+  CV F1-Score:    0.8414 ± 0.0212
+
+====================================================================================================
+Training Logistic Regression...
+
+Logistic Regression Results:
+----------------------------------------------------------------------------------------------------
+  Train Accuracy: 0.9334 (93.34%)
+  Test Accuracy:  0.8494 (84.94%)
+  Train F1-Score: 0.9337 (93.37%)
+  Test F1-Score:  0.8491 (84.91%)
+  Test ROC-AUC:   0.9203 (92.03%)
+  CV F1-Score:    0.8367 ± 0.0093
+
+====================================================================================================
+  COMPARISON TABLE - ALL MODELS
+====================================================================================================
+
+
+Model                          Train Acc    Test Acc     Test F1      Test ROC-AUC    CV F1          
+----------------------------------------------------------------------------------------------------
+Random Forest                  1.0000       0.9835       0.9835       0.9981          0.9669±0.0147
+Gradient Boosting              1.0000       0.9812       0.9812       0.9981          0.9735±0.0125
+Support Vector Machine (SVM)   0.9487       0.8682       0.8646       0.9387          0.8583±0.0204
+Neural Network (MLP)           0.9888       0.8729       0.8716       0.9342          0.8414±0.0212
+Logistic Regression            0.9334       0.8494       0.8491       0.9203          0.8367±0.0093
+
+====================================================================================================
+  DETAILED COMPARISON - TEST SET METRICS
+====================================================================================================
+
+                       Model  Test Accuracy  Test Precision  Test Recall  Test F1-Score  Test ROC-AUC  CV F1 Mean  CV F1 Std
+               Random Forest       0.983529        0.983525     0.983529       0.983521      0.998066    0.966919   0.014726
+           Gradient Boosting       0.981176        0.981424     0.981176       0.981211      0.998089    0.973471   0.012525
+Support Vector Machine (SVM)       0.868235        0.876576     0.868235       0.864585      0.938666    0.858270   0.020420
+        Neural Network (MLP)       0.872941        0.873564     0.872941       0.871586      0.934153    0.841423   0.021165
+         Logistic Regression       0.849412        0.848961     0.849412       0.849109      0.920316    0.836702   0.009286
+
+====================================================================================================
+  PER-CLASS METRICS COMPARISON (Test Set)
+====================================================================================================
+
+
+Model                          Precision (0)   Recall (0)      F1 (0)       Precision (1)   Recall (1)      F1 (1)      
+------------------------------------------------------------------------------------------------------------------------
+Random Forest                  0.9843          0.9882          0.9862       0.9824          0.9766          0.9795      
+Gradient Boosting              0.9920          0.9764          0.9841       0.9657          0.9883          0.9769      
+Support Vector Machine (SVM)   0.8390          0.9646          0.8974       0.9323          0.7251          0.8158      
+Neural Network (MLP)           0.8676          0.9291          0.8973       0.8824          0.7895          0.8333      
+Logistic Regression            0.8682          0.8819          0.8750       0.8204          0.8012          0.8107      
+
+====================================================================================================
+  CONFUSION MATRICES (Test Set)
+====================================================================================================
+
+
+Random Forest:
+                Predicted
+              Comfort (0)  Discomfort (1)
+  Actual Comfort (0)       251              3
+  Actual Discomfort (1)      4            167
+
+Gradient Boosting:
+                Predicted
+              Comfort (0)  Discomfort (1)
+  Actual Comfort (0)       248              6
+  Actual Discomfort (1)      2            169
+
+Support Vector Machine (SVM):
+                Predicted
+              Comfort (0)  Discomfort (1)
+  Actual Comfort (0)       245              9
+  Actual Discomfort (1)     47            124
+
+Neural Network (MLP):
+                Predicted
+              Comfort (0)  Discomfort (1)
+  Actual Comfort (0)       236             18
+  Actual Discomfort (1)     36            135
+
+Logistic Regression:
+                Predicted
+              Comfort (0)  Discomfort (1)
+  Actual Comfort (0)       224             30
+  Actual Discomfort (1)     34            137
+
+====================================================================================================
+  BEST MODEL ANALYSIS
+====================================================================================================
+
+Best Test Accuracy: Random Forest (98.35%)
+Best Test F1-Score: Random Forest (98.35%)
+Best Test ROC-AUC:  Gradient Boosting (99.81%)
+
+✓ Comparison results saved to results/model_comparison.csv
+✓ Best model (Random Forest) saved to results/
+
+====================================================================================================
+  COMPARISON COMPLETE
+====================================================================================================
+
+
+Summary:
+  ✓ Compared 5 models
+  ✓ Results saved to results/model_comparison.csv
+  ✓ Best model saved
+
+Use these results in your independent study document!
