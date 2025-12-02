@@ -1,0 +1,41 @@
+  CONFUSION MATRICES - FOR DOCUMENTATION
+====================================================================================================
+
+
+Random Forest Confusion Matrix (Test Set):
+┌─────────────────────────────────────────┐
+│                Predicted                 │
+│              Comfort  Discomfort         │
+├─────────────────────────────────────────┤
+│ Actual Comfort (0)   251        3        │
+│ Actual Discomfort (1)  4      167       │
+└─────────────────────────────────────────┘
+Total Errors: 7 (1.65%)
+
+Gradient Boosting Confusion Matrix (Test Set):
+┌─────────────────────────────────────────┐
+│                Predicted                 │
+│              Comfort  Discomfort         │
+├─────────────────────────────────────────┤
+│ Actual Comfort (0)   248        6        │
+│ Actual Discomfort (1)  2      169       │
+└─────────────────────────────────────────┘
+Total Errors: 8 (1.88%)
+
+Support Vector Machine Confusion Matrix (Test Set):
+┌─────────────────────────────────────────┐
+│                Predicted                 │
+│              Comfort  Discomfort         │
+├─────────────────────────────────────────┤
+│ Actual Comfort (0)   245        9        │
+│ Actual Discomfort (1) 47      124        │
+└─────────────────────────────────────────┘
+Total Errors: 56 (13.18%)
+
+
+====================================================================================================
+  FEATURE IMPORTANCE - FOR DOCUMENTATION
+====================================================================================================
+
+
+Top 10 Most Important Features (Regression Model):

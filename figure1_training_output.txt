@@ -1,0 +1,60 @@
+
+====================================================================================================
+  DOCUMENTATION OUTPUT GENERATOR
+  Use these outputs for screenshots in your independent study document
+====================================================================================================
+
+====================================================================================================
+  MODEL TRAINING OUTPUT - FOR DOCUMENTATION
+====================================================================================================
+
+
+Dataset Statistics:
+- Total feature windows: 2,324
+- Training samples: 1,697 (80%)
+- Test samples: 425 (20%)
+- Total features: 386 per window
+- Sensors: Accelerometer, Gyroscope, Magnetometer (3-axis each)
+
+================================================================================
+BINARY CLASSIFIER RESULTS
+================================================================================
+
+Training Set Performance:
+- Accuracy: 99.76%
+- Precision: 99.77%
+- Recall: 99.76%
+- F1-Score: 99.76%
+- ROC-AUC: 100.00%
+- Samples: 1,697
+
+Test Set Performance:
+- Accuracy: 82.35%
+- Precision: 82.99%
+- Recall: 82.35%
+- F1-Score: 81.81%
+- ROC-AUC: 93.35%
+- Samples: 425
+
+Per-Class Performance (Test Set):
+- Comfortable (0): Precision 80.34%, Recall 93.31%, F1 86.34%
+- Uncomfortable (1): Precision 86.92%, Recall 66.08%, F1 75.08%
+
+Cross-Validation:
+- CV Mean F1-Score: 81.80% ± 3.02%
+
+================================================================================
+REGRESSION MODEL RESULTS
+================================================================================
+
+Training Set Performance:
+- R² Score: 92.41%
+- Mean Squared Error (MSE): 0.3475
+- Mean Absolute Error (MAE): 0.4303
+- Root Mean Squared Error (RMSE): 0.5895
+- Samples: 1,697
+
+Test Set Performance:
+- R² Score: 58.79%
+- Mean Squared Error (MSE): 1.9767
+- Mean Absolute Error (MAE): 1.0175

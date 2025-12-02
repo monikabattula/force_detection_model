@@ -1,0 +1,41 @@
+  FEATURE IMPORTANCE - FOR DOCUMENTATION
+====================================================================================================
+
+
+Top 10 Most Important Features (Regression Model):
+┌─────┬──────────────────┬──────────────┐
+│ Rank│ Feature         │ Importance     │
+├─────┼──────────────────┼──────────────┤
+│  1  │ MAG_z_max       │   22.42%      │
+│  2  │ MAG_x_max       │    4.58%      │
+│  3  │ MAG_z_q75       │    2.22%      │
+│  4  │ MAG_y_q25       │    1.93%      │
+│  5  │ MAG_y_median    │    1.91%      │
+│  6  │ MAG_y_q75       │    1.88%      │
+│  7  │ MAG_z_median    │    1.79%      │
+│  8  │ ACC_y_peak_mean │    1.76%      │
+│  9  │ MAG_x_min       │    1.71%      │
+│ 10  │ MAG_z_mean      │    1.49%      │
+└─────┴──────────────────┴──────────────┘
+
+Key Observation: Magnetometer Z-axis features dominate force prediction.
+
+Top 10 Most Important Features (Binary Classifier):
+┌─────┬──────────────────┬──────────────┐
+│ Rank│ Feature         │ Importance     │
+├─────┼──────────────────┼──────────────┤
+│  1  │ MAG_z_mean      │    2.30%      │
+│  2  │ MAG_z_rms       │    2.15%      │
+│  3  │ MAG_z_median    │    1.76%      │
+│  4  │ MAG_z_q75       │    1.63%      │
+│  5  │ MAG_z_max       │    1.47%      │
+│  6  │ MAG_z_q25       │    1.47%      │
+│  7  │ MAG_z_min       │    1.46%      │
+│  8  │ MAG_y_q75       │    1.46%      │
+│  9  │ ACC_y_peak_mean │    1.41%      │
+│ 10  │ MAG_y_q25       │    1.41%      │
+└─────┴──────────────────┴──────────────┘
+
+Key Observation: Magnetometer Z-axis features are most important for both tasks.
+
+
